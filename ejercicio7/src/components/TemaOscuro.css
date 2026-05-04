@@ -1,0 +1,23 @@
+.tema-claro {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border: 2px solid #ccc;
+}
+
+.tema-oscuro {
+  background-color: #1a1a2e;
+  color: #f0f0f0;
+  border: 2px solid #444;
+}
+
+.boton-claro {
+  background-color: #1a1a2e;
+  color: #f0f0f0;
+  border: none;
+}
+
+.boton-oscuro {
+  background-color: #f0f0f0;
+  color: #1a1a2e;
+  border: none;
+}

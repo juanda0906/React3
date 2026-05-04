@@ -1,0 +1,145 @@
+.encuesta-contenedor {
+  max-width: 500px;
+  margin: 40px auto;
+  font-family: sans-serif;
+}
+
+.encuesta-titulo {
+  text-align: center;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.encuesta-subtitulo {
+  text-align: center;
+  color: #888;
+  margin-bottom: 28px;
+  font-size: 14px;
+}
+
+.seccion {
+  margin-bottom: 24px;
+}
+
+.campo-label {
+  font-weight: bold;
+  color: #1a1a2e;
+  font-size: 15px;
+}
+
+.campo-label span {
+  color: red;
+}
+
+.radio-opciones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.radio-opcion {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.radio-opcion.activo {
+  border-color: #4a90e2;
+  background-color: #eaf4ff;
+}
+
+.radio-opcion span {
+  font-size: 15px;
+}
+
+.select-campo {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.textarea-campo {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  resize: vertical;
+  box-sizing: border-box;
+  margin-top: 10px;
+  font-family: sans-serif;
+}
+
+.botones {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.btn-enviar {
+  flex: 1;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #1a1a2e;
+  color: #fff;
+  transition: opacity 0.2s ease;
+}
+
+.btn-enviar:hover {
+  opacity: 0.85;
+}
+
+.btn-reset {
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: #fff;
+  color: #333;
+  transition: all 0.2s ease;
+}
+
+.btn-reset:hover {
+  background-color: #f5f5f5;
+}
+
+.mensaje-exito {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: #d4edda;
+  border: 1px solid #b2dfdb;
+  text-align: center;
+}
+
+.mensaje-exito p:first-child {
+  margin: 0 0 4px;
+  font-weight: bold;
+  color: #1a5e1a;
+  font-size: 16px;
+}
+
+.mensaje-exito p:last-child {
+  margin: 0;
+  color: #333;
+  font-size: 14px;
+}
